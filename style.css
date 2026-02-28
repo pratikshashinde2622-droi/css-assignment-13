@@ -1,0 +1,68 @@
+.text{
+    background-color: darkgrey;
+    color: sienna;
+    font-size: 30px;
+    padding: 20px;
+    text-align: center;
+    font-family:cursive;
+}
+
+        .p{
+            color:darkviolet;
+            font-size: 20px;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .img1 {
+            width: 500px;
+            margin-left: 400px;
+        
+        }
+        .img1:hover {
+            border: 3px solid red;
+            transition: 0.5s;
+        }
+
+        .box {
+            color: black;
+            background-color: lightgray;
+            border: none;
+            border-radius: 10px;
+            padding: 20px;
+            margin-left: 500px;
+            margin-top: 50px;
+            margin-bottom: 50px;
+        }
+        
+        .box:hover{
+            background-color: turquoise;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+        .student{
+            width: 500px;
+            margin-left: 400px;
+        }
+        
+        .student:hover{
+            border-radius: 50%;
+           border: 3px solid black;
+           transition: 0.5s;
+        }
+
+        .love-img{
+            width: 50px;
+            margin-right: auto;
+        } 
+        
+        .peace-img{
+            width: 500px;
+            margin-left: 400px; 
+            margin-top: 20px;  
+        }
+        .peace-img:hover{
+            background-color: pink;
+           border: 5px solid pink;
+           transition: 0.5s;
+        }   
